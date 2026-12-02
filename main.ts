@@ -22,7 +22,7 @@ const PACER_FIRST_BAR = 120;
 const PACER_EVERY = 45;
 const PACER_TRADE_GOAL = 26;
 const MIN_BUY = 1_000_000n; // never bother with a buy under $1
-const MIN_LEG_BUY = 50_000_000n; // strategy legs wait rather than nibble
+const MIN_LEG_BUY = 49_000_000n; // strategy legs wait rather than nibble
 
 type Leg = 'base' | 'rot' | 'pacer';
 interface SentOrder { leg: Leg; side: 'buy' | 'sell'; symbol: string }
